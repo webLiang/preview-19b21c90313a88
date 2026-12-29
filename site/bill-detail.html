@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>账单详情 | 账单演示</title>
+  <link rel="stylesheet" href="css/bills.css">
+  <link rel="stylesheet" href="css/demo.css">
+</head>
+<body>
+  <div class="bill-viewport">
+    <div class="bill-stage detail-stage demo-stage">
+      <header class="bill-status">
+        <time class="bill-status-time" id="billClock" aria-label="当前时间"></time>
+      </header>
+      <a class="detail-back demo-back" href="bills.html" aria-label="返回账单列表"></a>
+      <h1 class="detail-title">账单详情</h1>
+      <p class="demo-detail-label">示例数据</p>
+
+      <section class="detail-card detail-hero">
+        <span class="detail-avatar demo-avatar" aria-hidden="true">账</span>
+        <p class="detail-name" data-demo-name></p>
+        <p class="detail-amount" data-demo-amount></p>
+        <p class="detail-ok">交易成功</p>
+
+        <dl class="detail-fields">
+          <div class="detail-row"><dt class="detail-label">创建时间</dt><dd class="detail-value" data-demo-date></dd></div>
+          <div class="detail-row"><dt class="detail-label">付款方式</dt><dd class="detail-value">示例余额</dd></div>
+          <div class="detail-row"><dt class="detail-label">转账备注</dt><dd class="detail-value">示例转账</dd></div>
+          <div class="detail-row"><dt class="detail-label">对方账户</dt><dd class="detail-value" data-demo-name></dd></div>
+          <div class="detail-row"><dt class="detail-label">订单号</dt><dd class="detail-value" data-demo-reference></dd></div>
+        </dl>
+      </section>
+
+      <section class="detail-card detail-manage demo-manage">
+        <h2>账单管理</h2>
+        <dl>
+          <div class="detail-row"><dt class="detail-label">账单分类</dt><dd class="detail-value">转账</dd></div>
+          <div class="detail-row"><dt class="detail-label">计入收支</dt><dd class="detail-value">是</dd></div>
+        </dl>
+      </section>
+
+      <div class="detail-links demo-links">
+        <a href="bills.html">查看往来记录</a>
+        <a href="bill-proof.html">往来流水证明</a>
+      </div>
+    </div>
+  </div>
+  <script src="js/bills-fit.js"></script>
+  <script src="js/bill-clock.js"></script>
+  <script src="js/demo-data.js"></script>
+</body>
+</html>

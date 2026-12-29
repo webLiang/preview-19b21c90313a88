@@ -1,0 +1,116 @@
+.demo-stage {
+  --blue: #176c65;
+  background: #f1f6f5;
+}
+
+.demo-heading {
+  position: absolute;
+  top: 151px;
+  left: 47px;
+  font-size: 48px;
+  line-height: 56px;
+}
+
+.demo-search {
+  left: 190px;
+  width: 525px;
+}
+
+.demo-search input {
+  min-width: 0;
+  flex: 1;
+}
+
+.demo-search-icon {
+  position: relative;
+  width: 30px;
+  height: 30px;
+  margin-right: 7px;
+  border: 3px solid currentColor;
+  border-radius: 50%;
+}
+
+.demo-search-icon::after {
+  position: absolute;
+  right: -12px;
+  bottom: -4px;
+  width: 14px;
+  height: 3px;
+  transform: rotate(45deg);
+  background: currentColor;
+  content: "";
+}
+
+.demo-promo,
+.demo-detail-label {
+  border-radius: 50px;
+  background: #d5ede7;
+  color: #145b54;
+  font-size: 34px;
+  text-align: center;
+}
+
+.demo-promo {
+  top: 130px;
+  left: 741px;
+  width: 295px;
+  height: 90px;
+  line-height: 90px;
+}
+
+.demo-stage .bill-tab.is-on {
+  color: var(--blue);
+  background: #d5ede7;
+}
+
+.demo-records {
+  height: auto;
+}
+
+.demo-records[hidden] {
+  display: none;
+}
+
+.demo-avatar {
+  display: grid;
+  place-items: center;
+  background: #d5ede7;
+  color: #145b54;
+  font-size: 42px;
+  font-weight: 650;
+}
+
+.demo-back::before {
+  position: absolute;
+  top: 12px;
+  left: 10px;
+  width: 25px;
+  height: 25px;
+  border: solid #222;
+  border-width: 0 0 4px 4px;
+  transform: rotate(45deg);
+  content: "";
+}
+
+.demo-detail-label {
+  position: absolute;
+  top: 144px;
+  right: 47px;
+  padding: 10px 22px;
+}
+
+.demo-manage {
+  height: 325px;
+  padding: 30px 36px;
+}
+
+.demo-manage h2 {
+  margin-bottom: 30px;
+  font-size: 44px;
+}
+
+.demo-links {
+  top: 1655px;
+  color: var(--blue);
+  font-weight: 550;
+}

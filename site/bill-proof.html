@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="referrer" content="no-referrer">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>流水证明样例 | 账单演示</title>
+  <link rel="stylesheet" href="css/proof.css">
+</head>
+<body>
+  <main class="proof-wrap">
+    <nav class="proof-navigation" aria-label="流水证明操作">
+      <a id="proofNavigation" href="bills.html">返回账单</a>
+      <button type="button" data-demo-print>打印 / 保存 PDF</button>
+    </nav>
+    <article class="sheet">
+      <p class="proof-label">演示样例</p>
+      <h1>往来流水证明样例</h1>
+      <p class="proof-number" data-demo-proof-number></p>
+      <dl class="proof-information">
+        <div><dt>申请方</dt><dd>示例账户 A</dd></div>
+        <div><dt>币种</dt><dd>人民币</dd></div>
+        <div><dt>生成时间</dt><dd data-demo-proof-date></dd></div>
+      </dl>
+      <table>
+        <thead><tr><th scope="col">交易对象</th><th scope="col">方向</th><th scope="col">金额（元）</th><th scope="col">交易时间</th></tr></thead>
+        <tbody data-demo-proof-records></tbody>
+      </table>
+      <p class="proof-note">本页用于界面演示，所有交易均为虚构示例。</p>
+    </article>
+  </main>
+  <script src="js/demo-data.js"></script>
+</body>
+</html>

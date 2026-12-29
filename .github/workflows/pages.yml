@@ -1,0 +1,45 @@
+name: Deploy preview
+
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: github-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Prepare preview files
+        shell: bash
+        env:
+          PREVIEW_SUBDIRECTORY: ${{ secrets.PREVIEW_SUBDIRECTORY }}
+        run: |
+          if [[ ! "$PREVIEW_SUBDIRECTORY" =~ ^[0-9a-f]{36}$ ]]; then
+            echo "Preview path configuration is missing or invalid."
+            exit 1
+          fi
+          mkdir -p "dist/$PREVIEW_SUBDIRECTORY"
+          cp -R site/. "dist/$PREVIEW_SUBDIRECTORY/"
+          touch dist/.nojekyll
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+          retention-days: 1
+  deploy:
+    needs: build
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/deploy-pages@v4
